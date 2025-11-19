@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1024dp"
+    android:height="1024dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+
+    <!-- Soft pastel glow -->
+    <path
+        android:fillColor="#55FFC7D9"
+        android:pathData="M512,132
+            a380,380 0 1,0 0.1,0 z" />
+
+    <!-- Sun rays -->
+    <group android:strokeColor="#FFD36B" android:strokeWidth="36"
+        android:strokeLineCap="round">
+
+        <path android:pathData="M512,110 L512,240" />
+        <path android:pathData="M512,784 L512,914" />
+        <path android:pathData="M110,512 L240,512" />
+        <path android:pathData="M784,512 L914,512" />
+
+        <path android:pathData="M260,260 L340,340" />
+        <path android:pathData="M684,684 L764,764" />
+        <path android:pathData="M260,764 L340,684" />
+        <path android:pathData="M684,340 L764,260" />
+    </group>
+
+    <!-- Heart -->
+    <path
+        android:fillColor="#FF4A7F"
+        android:strokeColor="#FF2F68"
+        android:strokeWidth="8"
+        android:pathData="
+            M512,720
+            L350,520
+            C260,430 280,300 390,260
+            C450,240 500,270 512,320
+            C524,270 574,240 634,260
+            C744,300 764,430 674,520
+            L512,720 z" />
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="#3A1F2D"
+        android:pathData="M470,448 a22,22 0 1,0 0.1,0 z" />
+
+    <path
+        android:fillColor="#3A1F2D"
+        android:pathData="M555,448 a22,22 0 1,0 0.1,0 z" />
+
+    <!-- Smile -->
+    <path
+        android:strokeColor="#3A1F2D"
+        android:strokeWidth="22"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M450,530 Q512,580 574,530" />
+
+</vector>

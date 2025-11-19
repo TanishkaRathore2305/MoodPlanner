@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1054543631681",
+    "project_id": "moodplanner-37e3b",
+    "storage_bucket": "moodplanner-37e3b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1054543631681:android:a6c45b8284298b0d793dc0",
+        "android_client_info": {
+          "package_name": "com.example.moodplanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq2GHkhzBdIJXC15I5aaEhcMCH9nxpdag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
